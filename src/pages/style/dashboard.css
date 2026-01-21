@@ -1,0 +1,8 @@
+.barChart__conatainer{
+    height: 400px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 1px solid #0A84FF;
+    border-radius: 8px;
+    padding: 20px 40px;
+    color: #fff !important;
+}

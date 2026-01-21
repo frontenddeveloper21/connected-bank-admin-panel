@@ -1,0 +1,146 @@
+.sidebar__container{
+    width: 264px;
+    min-height: 90vh;
+    margin-bottom: 20vh;
+    position: fixed;
+    inset: 0;
+    background-color: #fff;
+    border-top-right-radius: 54px;
+    border-bottom-right-radius: 54px;
+}
+
+
+
+.main__component{
+    width: calc(100% - 284px);
+    margin-left: 284px;
+}
+
+.logo__img{
+    width: 140px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.sideBar__view{
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border-top-right-radius: 54px;
+    border-bottom-right-radius: 54px;
+}
+
+.navLink___content{
+    width: 100%;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.nav__link{
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+}
+
+.nav__linkAct{
+    color: rgb(150, 66, 178);
+}
+
+.nav__subName{
+    font-size: 14px;
+    font-weight: 500;
+    color: #000;
+}
+
+.logoutIcon{
+    font-size: 18px;
+    color: #fff;
+}
+
+.sideBar__navIcon{
+    font-size: 18px;
+    color: #111;
+}
+
+.sideBar__navIconAct{
+    font-size: 18px;
+    color: rgb(150, 66, 178);
+}
+
+.sideBar__logout{
+    background-color: rgb(223, 73, 73);
+    border-radius: 8px;
+}
+
+.logOut__name{
+    color: #fff;
+    font-size: 16px;
+}
+
+.sideBar__subContainer {
+    max-height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    transition: max-height 0.5s ease, opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.sideBar__subContainer.open {
+    max-height: 300px; 
+    visibility: visible;
+}
+
+.navLink__name {
+    /* position: absolute; */
+    /* left: 100%; 
+    top: 50%; */
+    /* transform: translateY(-50%) translateX(-10px);  */
+    /* background-color: #FF6700; */
+    color: black;
+    font-size: 12px;
+    border-radius: 4px;
+    /* padding: 4px 16px; */
+    /* white-space: nowrap; */
+    /* z-index: 99; */
+    /* opacity: 0; */
+    /* visibility: hidden; */
+    /* transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s; */
+}
+
+.bg__img{
+    width: 100%;
+    height: 248px;
+    background-image: url(../assets/bgImg.png);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.noti__count{
+    width: 24px;
+    height: 24px;
+    background-color: #0A84FF;
+    border-radius: 50%;
+}
+
+.noti__countNo{
+    font-size: 12px;
+    color: #fff;
+}
+
+.noti__header{
+    position: relative;
+}
+
+.noti__count{
+    position: absolute;
+    top: -10px;
+    right: -10px;
+}
+
+.sideBar__noScroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+.sideBar__noScroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;  
+}

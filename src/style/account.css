@@ -1,0 +1,308 @@
+.export__container{
+    border: 1px solid #0A84FF;
+    border-radius: 4px;
+    position: relative;
+    background-color: #0A84FF;
+    width: 144px;
+}
+
+.export__name{
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.export__icon{
+    color: #fff;
+    font-size: 18px;
+}
+
+.AiOutlineFilePdf{
+    color: #fff;
+    font-size: 18px;
+}
+
+.PiMicrosoftExcelLogoLight{
+    color: #fff;
+    font-size: 18px;
+}
+
+.delete__btn{
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    background: #0A84FF;
+    backdrop-filter: blur(20px);    
+    color: #FFF;
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+}
+
+.delete__btn::after {
+  content: "Delete";
+  position: absolute;
+  bottom: 120%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: black;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.delete__btn:hover::after {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+.edit__btn{
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    border: 1px solid #0A84FF;
+    background: #0A84FF;
+    box-shadow: 0px 23px 6px 0px rgba(99, 99, 99, 0.00), 0px 15px 6px 0px rgba(99, 99, 99, 0.01), 0px 8px 5px 0px rgba(99, 99, 99, 0.03), 0px 4px 4px 0px rgba(99, 99, 99, 0.04), 0px 1px 2px 0px rgba(99, 99, 99, 0.05);
+    cursor: pointer;
+    position: relative;
+    color: #fff;
+}
+  
+.edit__btn::after {
+    content: "Edit";
+    position: absolute;
+    bottom: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: black;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out;
+}
+  
+.edit__btn:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+.view__btn{
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    background: #0A84FF;
+    color: #FFF;
+    backdrop-filter: blur(20px);
+    cursor: pointer;
+    position: relative;
+    font-size: 18px;
+}
+  
+.view__btn::after {
+    content: "View";    
+    position: absolute;
+    bottom: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: black;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out;
+}
+  
+.view__btn:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+.contest__matchDetail{
+    border-radius: 8px;
+    border: 1px solid #0A84FF;
+    background: #fff;
+}
+
+.contest__matchType{
+    color: #0A84FF;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.contest__matchDate{
+    color: #FFF;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.contest__matchTeamLogo{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.contest__matchTeamName{
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.contest__rankList{
+    border: 1px solid #0A84FF;
+    border-radius: 6px;
+}
+
+@media only screen and (max-width:640px){
+    .contest__matchTeamName{
+        color: #FFF;
+        font-size: 12px;
+        font-weight: 500;
+    }
+    .contest__matchType{
+        color: #0A84FF;
+        font-size: 16px;
+        font-weight: 500;
+    }
+    .contest__matchTeamLogo{
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+}
+
+.contest__rank{
+    color: #0A84FF;
+    font-weight: 600;
+    border-bottom: 1px solid #0A84FF;
+}
+
+.contest__rankRight{
+    border-right: 1px solid #0A84FF;
+}
+
+.contest__rankName{
+    font-size: 14px;
+    color: #000;
+    font-weight: 500;
+}
+
+.contest__rankName{
+    border-bottom: 1px solid #0A84FF;
+}
+
+.Contest__enable__btn{
+    width: 300px;
+    height: 48px;
+    background-color: #0A84FF;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #000;
+}
+
+.Contest__disable__btn{
+    width: 300px;
+    height: 48px;
+    background-color: transparent;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #0A84FF;
+    cursor: no-drop;
+}
+
+.rankPrice__list{
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* Select DatePicker style */
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker{
+    padding: 8px 11px 8px;
+    color: transparent;
+    border-color: #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker-outlined {
+    background-color: transparent;
+    border-color: #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker .ant-picker-input >input{
+    color: #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker .ant-picker-input >input::placeholder {
+    color: #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker .ant-picker-separator{
+    color: #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker .ant-picker-suffix{
+    color: #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker-outlined:focus-within{
+    background-color: transparent;
+    border-color: #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker-outlined:hover{
+    border-color: #0A84FF;
+    background-color: transparent;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker-range .ant-picker-active-bar{
+    background-color: #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker-dropdown .ant-picker-panel-container{
+    background-color: #000;
+    border: 1px solid #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker-dropdown .ant-picker-content th, :where(.css-dev-only-do-not-override-tjsggz).ant-picker-dropdown .ant-picker-content td{
+    color: #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker-dropdown .ant-picker-cell-in-view{
+    color: #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker-dropdown .ant-picker-header{
+    color: #0A84FF;
+    border-bottom: 1px solid #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker-dropdown .ant-picker-cell-in-view.ant-picker-cell-today .ant-picker-cell-inner::before{
+    border: 1px solid #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker-dropdown .ant-picker-cell-in-view.ant-picker-cell-range-start:not(.ant-picker-cell-disabled) .ant-picker-cell-inner, :where(.css-dev-only-do-not-override-tjsggz).ant-picker-dropdown .ant-picker-cell-in-view.ant-picker-cell-range-end:not(.ant-picker-cell-disabled) .ant-picker-cell-inner{
+    background-color: #0A84FF;
+}
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-picker-dropdown .ant-picker-header button{
+    color: #0A84FF;
+}

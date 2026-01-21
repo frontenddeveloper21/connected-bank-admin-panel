@@ -1,0 +1,29 @@
+.accountAcctivate__KycreUpload{
+    width: 100%;
+    height: 48px;
+    max-height: fit-content;
+    border-radius: 8px;
+    border: 1px solid #0A84FF;
+    position: relative;
+}
+
+.accountAcctivate__showName{
+    color: #2A2A2A;
+    font-size: 14px;
+    font-weight: 500;
+    width: 100%;
+}
+
+.kycDoc__btn{
+    width: 122px;
+    height: 48px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: #0A84FF;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

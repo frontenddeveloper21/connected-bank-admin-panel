@@ -1,0 +1,324 @@
+.popup__container{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    z-index: 999;
+    visibility: hidden;
+    transition: opacity 0.6s ease-in-out, visibility 0.6s ease-in-out;
+}
+
+.popup__container.open{
+    opacity: 1;
+    visibility: visible;
+}
+
+.popup__content{
+    height: fit-content;
+    /* background: rgba(255, 255, 255, 0.05); */
+    background-color: #fff;
+    backdrop-filter: blur(70px);
+    border-radius: 4px;
+    transform: translateY(0%);
+    transition: all 0.6s ease-in-out;
+    opacity: 0;
+    border: 1px solid #C3C3C3;
+}
+
+.popup__container.open .popup__content{
+    opacity: 1;
+    transform: translateY(50px);
+}
+
+.close__container{
+    width: 24px;
+    height: 24px;
+    border: 1px solid #0A84FF;
+    background-color: #0A84FF;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.add__departName{
+    font-size: 16px;
+    color: #000;
+    font-weight: 600;
+}
+
+.close__icon{
+    font-size: 18px;
+    color: #fff;
+}
+
+.input__label{
+    font-size: 14px;
+    color: #000;
+    font-weight: 500;
+}
+
+.popup__input{
+    width: 100%;
+    height: 48px;
+    border-radius: 6px;
+    border: 1px solid #C3C3C3;
+    font-size: 14px;
+    font-weight: 500;
+    color: #000;
+    outline: none;
+}
+
+.popup__input1{
+    width: 100%;
+    height: 48px;
+    border-radius: 6px;
+    border: 1px solid #C3C3C3;
+    font-size: 14px;
+    font-weight: 500;
+    outline: none;
+}
+
+@media only screen and (max-width:640px) {
+    .input__label{
+        font-size: 12px;
+        color: #000;
+        font-weight: 500;
+    }
+   
+    .add__departName{
+        font-size: 14px;
+    }
+    .popup__input1{
+        height: 40px;
+    }
+    .password__input{
+    font-size: 12px;
+    }
+}
+
+.addBene__container {
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    display: flex;
+    justify-content: end;
+    transition: opacity 0.5s ease, visibility 0.5s ease, pointer-events 0.5s ease;
+}
+
+.addBene__open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.addBene__form {
+    width: 427px;
+    height: 100%;
+    background-color: #fff;
+    transform: translateX(100%);
+    transition: transform 0.5s ease;
+}
+
+.addBene__open .addBene__form {
+    transform: translateX(0);
+}
+
+.password__signIn{
+    border: 1px solid #C3C3C3;
+    height: 48px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.password__input{
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    outline: none;
+    width: 100%;
+    color: #000;
+}
+
+.FaRegEye{
+    color: #0A84FF;
+}
+
+.popup__btn{
+    width: 200px;
+    height: 48px;
+    background-color: #0A84FF;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.submit__btn{
+    background-color:#0A84FF;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.Popup__create__btn{
+    width: 300px;
+    height: 48px;
+    background-color: #0A84FF;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #000;
+}
+
+.loader__contestBtn{
+    width: 300px;
+    height: 48px;
+    background-color: transparent;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #0A84FF;
+}
+
+.signLoader__btn{
+    width: 100%;
+    height: 48px;
+    background-color: transparent;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #0A84FF;
+}
+
+.Loader__btn{
+    width: 100%;
+    height: 48px;
+    background-color: transparent;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+/* User Popup style */
+
+.user__popupContainer{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    z-index: 999;
+    visibility: hidden;
+    transition: opacity 0.6s ease-in-out, visibility 0.6s ease-in-out;
+}
+
+.user__popupContainer.open{
+    opacity: 1;
+    visibility: visible;
+}
+
+.user__popup{
+    width: 700px;
+    height: fit-content;
+    /* background: rgba(255, 255, 255, 0.05); */
+    backdrop-filter: blur(70px);
+    border-radius: 12px;
+    transform: translateY(0%);
+    transition: all 0.6s ease-in-out;
+    opacity: 0;
+}
+
+.user__popupContainer.open .user__popup{
+    opacity: 1;
+    transform: translateY(80px);
+}
+
+.create__contestContainer{
+    border: 1px solid #0A84FF;
+    border-radius: 12px;
+}
+
+/* Add new Invoice */
+
+.addNew__invoiceContainer{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.6s ease-in-out, visibility 0.6s ease-in-out;
+    overflow-y: auto;
+}
+
+.addNew__invoiceContainer.open{
+    opacity: 1;
+    visibility: visible;
+}
+
+.addNew__invoiceContent{
+    height: 100vh;
+    border-left: 1px solid  #0A84FF;
+    background-color: #fff;
+    opacity: 0;
+    /* overflow-y: auto; */
+}
+
+.addNew__invoiceContainer.open .addNew__invoiceContent{
+    opacity: 1;
+}
+
+.pagination__link {
+  border-radius: 6px;
+  color: black;
+  background-color: transparent;
+  transition: 0.3s;
+}
+
+/* Active page styling */
+.numPage__active .pagination__link {
+  background-color: #0A84FF; /* or your theme color */
+  color: white !important;
+}
+
+.edit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 9999px; /* pill shape */
+  background: linear-gradient(135deg, #0A84FF, #4F9CFF);
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 18px rgba(10, 132, 255, 0.25);
+}
+
+.edit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(10, 132, 255, 0.35);
+}
+
+.edit-btn:active {
+  transform: scale(0.96);
+}

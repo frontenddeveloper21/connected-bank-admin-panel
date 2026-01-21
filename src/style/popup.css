@@ -1,0 +1,699 @@
+.popup__container{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    z-index: 999;
+    visibility: hidden;
+    transition: opacity 0.6s ease-in-out, visibility 0.6s ease-in-out;
+}
+
+.popup__container.open{
+    opacity: 1;
+    visibility: visible;
+}
+
+.popup__content{
+    height: fit-content;
+    /* background: rgba(255, 255, 255, 0.05); */
+    background-color: #fff;
+    backdrop-filter: blur(70px);
+    border-radius: 4px;
+    transform: translateY(0%);
+    transition: all 0.6s ease-in-out;
+    opacity: 0;
+    border: 1px solid #C3C3C3;
+}
+
+.popup__container.open .popup__content{
+    opacity: 1;
+    transform: translateY(50px);
+}
+
+.close__container{
+    width: 24px;
+    height: 24px;
+    border: 1px solid #0A84FF;
+    background-color: #0A84FF;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.add__departName{
+    font-size: 16px;
+    color: #000;
+    font-weight: 600;
+}
+
+.close__icon{
+    font-size: 18px;
+    color: #fff;
+}
+
+.input__label{
+    font-size: 14px;
+    color: #000;
+    font-weight: 500;
+}
+
+.popup__input{
+    width: 100%;
+    height: 48px;
+    border-radius: 6px;
+    border: 1px solid #C3C3C3;
+    font-size: 14px;
+    font-weight: 500;
+    color: #000;
+    outline: none;
+}
+
+.popup__input1{
+    width: 100%;
+    height: 48px;
+    border-radius: 6px;
+    border: 1px solid #C3C3C3;
+    font-size: 14px;
+    font-weight: 500;
+    outline: none;
+}
+
+
+
+@media only screen and (max-width:640px) {
+    .input__label{
+        font-size: 12px;
+        color: #000;
+        font-weight: 500;
+    }
+   
+    .add__departName{
+        font-size: 14px;
+    }
+    .popup__input1{
+        height: 40px;
+    }
+}
+
+.password__signIn{
+    border: 1px solid #C3C3C3;
+    height: 48px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.password__input{
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    outline: none;
+    width: 100%;
+    color: #000;
+}
+
+.FaRegEye{
+    color: #0A84FF;
+}
+
+.popup__btn{
+    width: 200px;
+    height: 48px;
+    background-color: #0A84FF;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.submit__btn{
+    background-color:#0A84FF;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.Popup__create__btn{
+    width: 300px;
+    height: 48px;
+    background-color: #0A84FF;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #000;
+}
+
+.loader__contestBtn{
+    width: 300px;
+    height: 48px;
+    background-color: transparent;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #0A84FF;
+}
+
+.signLoader__btn{
+    width: 100%;
+    height: 48px;
+    background-color: transparent;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #0A84FF;
+}
+
+.Loader__btn{
+    width: 100%;
+    height: 48px;
+    background-color: transparent;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+/* User Popup style */
+
+.user__popupContainer{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    z-index: 999;
+    visibility: hidden;
+    transition: opacity 0.6s ease-in-out, visibility 0.6s ease-in-out;
+}
+
+.user__popupContainer.open{
+    opacity: 1;
+    visibility: visible;
+}
+
+.user__popup{
+    width: 700px;
+    height: fit-content;
+    /* background: rgba(255, 255, 255, 0.05); */
+    backdrop-filter: blur(70px);
+    border-radius: 12px;
+    transform: translateY(0%);
+    transition: all 0.6s ease-in-out;
+    opacity: 0;
+}
+
+.user__popupContainer.open .user__popup{
+    opacity: 1;
+    transform: translateY(80px);
+}
+
+.create__contestContainer{
+    border: 1px solid #0A84FF;
+    border-radius: 12px;
+}
+
+/* Add new Invoice */
+
+.addNew__invoiceContainer{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.6s ease-in-out, visibility 0.6s ease-in-out;
+    overflow-y: auto;
+}
+
+.addNew__invoiceContainer.open{
+    opacity: 1;
+    visibility: visible;
+}
+
+.addNew__invoiceContent{
+    height: 100vh;
+    border-left: 1px solid  #0A84FF;
+    background-color: #fff;
+    opacity: 0;
+    /* overflow-y: auto; */
+}
+
+.addNew__invoiceContainer.open .addNew__invoiceContent{
+    opacity: 1;
+}
+
+.pagination__link {
+  border-radius: 6px;
+  color: black;
+  background-color: transparent;
+  transition: 0.3s;
+}
+
+/* Active page styling */
+.numPage__active .pagination__link {
+  background-color: #0A84FF; /* or your theme color */
+  color: white !important;
+}
+
+.edit-tooltip-btn {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #F4F7FF;
+  color: #0A84FF;
+  cursor: pointer;
+  border: 1px solid rgba(10, 132, 255, 0.15);
+  transition: all 0.25s ease;
+}
+
+.edit-tooltip-btn:hover {
+  background: #0A84FF;
+  color: white;
+  box-shadow: 0 8px 20px rgba(10, 132, 255, 0.3);
+}
+
+/* Tooltip text */
+.edit-tooltip {
+  position: absolute;
+  bottom: -38px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111827;
+  color: #fff;
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease;
+  pointer-events: none;
+}
+
+/* Tooltip arrow */
+.edit-tooltip::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 40%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 8px;
+  background: #111827;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+/* Show tooltip on hover */
+.edit-tooltip-btn:hover .edit-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(4px);
+}
+
+.edit-tooltip {
+  left: 50%;
+  top: -110%;
+  bottom: auto;
+  transform: translateY(-10%);
+}
+
+.edit-tooltip::after {
+  top: 94%;
+  left: 14px;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+
+
+.delete-tooltip-btn {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #fff5f4;
+  color: #ff220a;
+  cursor: pointer;
+  border: 1px solid rgba(255, 55, 10, 0.15);
+  transition: all 0.25s ease;
+}
+
+.delete-tooltip-btn:hover {
+  background: #ff2f0a;
+  color: white;
+  box-shadow: 0 8px 20px rgba(255, 22, 10, 0.3);
+}
+
+/* Tooltip text */
+.delete-tooltip {
+  position: absolute;
+  bottom: -38px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111827;
+  color: #fff;
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-weight: 600;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease;
+  pointer-events: none;
+}
+
+/* Tooltip arrow */
+.delete-tooltip::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 40%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 8px;
+  background: #111827;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+/* Show tooltip on hover */
+.delete-tooltip-btn:hover .delete-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(4px);
+}
+
+.delete-tooltip {
+  left: 50%;
+  top: -110%;
+  bottom: auto;
+  transform: translateY(-10%);
+}
+
+.delete-tooltip::after {
+  top: 94%;
+  left: 20px;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.wallet-tooltip-btn {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #F4F7FF;
+  color: #0A84FF;
+  cursor: pointer;
+  border: 1px solid rgba(10, 132, 255, 0.15);
+  transition: all 0.25s ease;
+}
+
+.wallet-tooltip-btn:hover {
+  background: #0A84FF;
+  color: white;
+  box-shadow: 0 8px 20px rgba(10, 132, 255, 0.3);
+}
+
+.wallet-tooltip {
+  position: absolute;
+  bottom: -38px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111827;
+  color: #fff;
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease;
+  pointer-events: none;
+}
+
+.wallet-tooltip::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 40%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 8px;
+  background: #111827;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.wallet-tooltip-btn:hover .wallet-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(4px);
+}
+
+.wallet-tooltip {
+  left: 50%;
+  top: -110%;
+  bottom: auto;
+  transform: translateY(-10%);
+}
+
+.wallet-tooltip::after {
+  top: 94%;
+  left: 39px;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+
+.download-tooltip-btn {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #F4F7FF;
+  color: #0A84FF;
+  cursor: pointer;
+  border: 1px solid rgba(10, 132, 255, 0.15);
+  transition: all 0.25s ease;
+}
+
+.download-tooltip-btn:hover {
+  background: #0A84FF;
+  color: white;
+  box-shadow: 0 8px 20px rgba(10, 132, 255, 0.3);
+}
+
+.download-tooltip {
+  position: absolute;
+  bottom: -38px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111827;
+  color: #fff;
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease;
+  pointer-events: none;
+}
+
+.download-tooltip::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 40%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 8px;
+  background: #111827;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.download-tooltip-btn:hover .download-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(4px);
+}
+
+.download-tooltip {
+  left: 50%;
+  top: -110%;
+  bottom: auto;
+  transform: translateY(-10%);
+}
+
+.download-tooltip::after {
+  top: 94%;
+  left: 30px;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+
+.export__container{
+    border: 1px solid #DADADA;
+    border-radius: 8px;
+    position: relative;
+    width: 144px;
+    background-color: #fff;
+    height: fit-content;
+}
+
+.fileUploadBox {
+    border: 2px dashed #d1d5db;
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+.fileUploadBox:hover {
+    border-color: #2563eb;
+    background-color: #f8fafc;
+}
+
+.fileUploadBtn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #2563eb;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.fileUploadBtn:hover {
+    background-color: #1d4ed8;
+}
+
+.fileInfo {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #374151;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.fileName {
+    font-weight: 500;
+}
+
+.fileType {
+    color: #6b7280;
+}
+
+.previewBox {
+    margin-top: 12px;
+}
+
+.previewBox img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+}
+
+.btnLoader {
+    width: 18px;
+    height: 18px;
+    border: 2.5px solid #ffffff;
+    border-top: 2.5px solid transparent;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* React DatePicker should always be on top */
+.react-datepicker-popper {
+    z-index: 99999 !important;
+}
+
+.react-datepicker {
+    z-index: 99999 !important;
+}
+
+.filters-bar {
+  position: relative;
+  z-index: 50;
+}
+
+/* Datepicker main container */
+.react-datepicker {
+  background-color: #ffffff !important;
+}
+
+/* Year & Month list background */
+.react-datepicker__year,
+.react-datepicker__year-wrapper,
+.react-datepicker__month,
+.react-datepicker__month-wrapper {
+  background-color: #ffffff !important;
+}
+
+/* Individual option */
+.react-datepicker__year-text,
+.react-datepicker__month-text {
+  background-color: #ffffff;
+}
+
+/* Hover effect */
+.react-datepicker__year-text:hover,
+.react-datepicker__month-text:hover {
+  background-color: #e6f0ff;
+}
+
+/* Selected year / month */
+.react-datepicker__year-text--selected,
+.react-datepicker__month-text--selected {
+  background-color: #2563eb !important; /* blue */
+  color: #ffffff;
+}
+
+/* Datepicker outer spacing */
+.react-datepicker {
+  padding: 5px 12px !important;
+}
+
+/* Year / Month grid spacing */
+.react-datepicker__year-wrapper,
+.react-datepicker__month-wrapper {
+  gap: 3px;
+}
+
+/* Individual year / month option */
+.react-datepicker__year-text,
+.react-datepicker__month-text {
+  padding: 3px 12px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin: 2px;
+}

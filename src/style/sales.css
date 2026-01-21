@@ -1,0 +1,333 @@
+.css-1o5fdv0-ReactDropdownSelect{
+    border-radius: 6px !important;
+    border: 1px solid #afadad !important;
+}
+
+.css-2dn83s-NoDataComponent{
+    color: #000 !important;
+}
+
+.css-1pmiko2-InputComponent::placeholder{
+    color: #0A84FF !important;
+}
+
+.css-1o5fdv0-ReactDropdownSelect:hover{
+    color: #0A84FF !important;
+}
+
+.css-1kgs3nr-DropdownHandleComponent svg{
+    color: #afadad;
+} 
+
+.css-13lhtxh-DropdownHandleComponent {
+    color: #0A84FF;
+}
+
+.assign__btn{
+    background-color: #0A84FF;
+    color: #fff;
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+.text__area{
+    width: 100%;
+    height: 100px;
+    border-radius: 6px;
+    border: 1px solid #afadad;
+    color: #000;
+    font-size: 14px;
+}
+
+.text__area:active{
+    border: 1px solid #afadad;
+}
+
+.status__sales{
+    width: 144px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #afadad;
+    font-size: 14px;
+}
+
+.addLead__sales{
+    height: 48px;
+    border-radius: 6px;
+    border: 1px solid #0A84FF;
+    font-size: 14px;
+}
+
+.status__salesCon{
+    border-radius: 6px;
+    border: 1px solid #afadad;
+    background-color: #fff;
+    color: #000;
+    font-size: 14px;
+}
+
+.MdKeyboardArrowDown{
+    font-size: 18px;
+}
+
+.css-12vfh6s-DropDown{
+    width: 100%;
+}
+
+.BiPhoneCall__sales{
+    color: #0A84FF;
+    font-size: 22px;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #0A84FF;
+    position: relative;
+    cursor: pointer;
+}
+
+.BiPhoneCall__sales::after{
+    position: absolute;
+    content: "Call";
+    font-size: 10px;
+    top: -85%;
+    letter-spacing: 1px;
+    background-color: #000;
+    padding: 4px 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 6px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.BiPhoneCall__sales:hover:after{
+    opacity: 1;
+    visibility: visible;
+}
+
+.Active__sevenuser{
+    color: #0A84FF;
+    font-size: 22px;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #0A84FF;
+    position: relative;
+    cursor: pointer;
+}
+
+.Active__sevenuser1{
+    color: #fff;
+    background-color: #0A84FF;
+    font-size: 22px;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #fff;
+    position: relative;
+    cursor: pointer;
+}
+
+.Active__sevenuser1::after{
+    position: absolute;
+    content: "Active";
+    font-size: 10px;
+    top: -85%;
+    letter-spacing: 1px;
+    background-color: #000;
+    padding: 4px 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 6px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.Active__sevenuser1:hover:after{
+    opacity: 1;
+    visibility: visible;
+}
+
+.Active__sevenuser::after{
+    position: absolute;
+    content: "Active";
+    font-size: 10px;
+    top: -85%;
+    letter-spacing: 1px;
+    background-color: #000;
+    padding: 4px 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 6px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.Active__sevenuser:hover:after{
+    opacity: 1;
+    visibility: visible;
+}
+
+.IoChatboxEllipsesOutline__sales{
+    color: #0A84FF;
+    font-size: 22px;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #0A84FF;
+    position: relative;
+    cursor: pointer;
+}
+
+.IoChatboxEllipsesOutline__sales::after{
+    position: absolute;
+    content: "Chat";
+    font-size: 10px;
+    top: -85%;
+    letter-spacing: 1px;
+    background-color: #000;
+    padding: 4px 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 6px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.IoChatboxEllipsesOutline__sales:hover:after{
+    opacity: 1;
+    visibility: visible;
+}
+
+.FaHandsHolding__sevenuser{
+    color: #0A84FF;
+    font-size: 22px;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #0A84FF;
+    position: relative;
+    cursor: pointer;
+}
+
+.FaHandsHolding__sevenuser::after{
+    position: absolute;
+    content: "Hold";
+    font-size: 10px;
+    top: -85%;
+    letter-spacing: 1px;
+    background-color: #000;
+    padding: 4px 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 6px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.FaHandsHolding__sevenuser:hover:after{
+    opacity: 1;
+    visibility: visible;
+}
+
+.HiOutlineMail__sales{
+    color: #0A84FF;
+    font-size: 22px;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #0A84FF;
+    position: relative;
+    cursor: pointer;
+}
+
+.HiOutlineMail__sales::after{
+    position: absolute;
+    content: "Email";
+    font-size: 10px;
+    top: -85%;
+    letter-spacing: 1px;
+    background-color: #000;
+    padding: 4px 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 6px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.HiOutlineMail__sales:hover:after{
+    opacity: 1;
+    visibility: visible;
+}
+
+.ImBlocked__sevenuser{
+    color: #0A84FF;
+    font-size: 22px;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #0A84FF;
+    position: relative;
+    cursor: pointer;
+}
+
+.ImBlocked__sevenuser::after{
+    position: absolute;
+    content: "Deactivate";
+    font-size: 10px;
+    top: -85%;
+    letter-spacing: 1px;
+    background-color: #000;
+    padding: 4px 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 6px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.ImBlocked__sevenuser:hover:after{
+    opacity: 1;
+    visibility: visible;
+}
+
+.upload__fileContainer{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+}
+
+.filter__name {
+    color: #0A84FF;
+    font-size: 16px;
+}
+
+.filter_container {
+    border: 1px solid #0A84FF;
+    width: 120px;
+}
+
+
+.search__container input, .userSearch__container input{
+    width: 100%;
+    height: 100%;
+    border: 1px solid #afadad;
+    outline: none;
+    color: #000;
+    font-size: 13px;
+    font-weight: 500;
+}                                                                                                                   
+
+.user__filterIcon{
+    color: #0A84FF;
+    font-size: 18px;
+}
+

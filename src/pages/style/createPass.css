@@ -1,0 +1,152 @@
+.createPass__container{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    inset: 0;
+    background: url(../assets/loginImg2.jpg) no-repeat;
+    background-size: 100% 100%;
+}
+
+.createPass__content{
+    height: fit-content;
+    border: 1px solid #FF6700;
+    border-radius: 12px;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.createPass__title{
+    font-size: 26px;
+    color: #fff;
+    font-weight: 600;
+}
+
+.createDetail{
+    color: #fff;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: rgb(95, 92, 92);
+    border-radius: 4px;
+}
+
+.FaExclamationCircle{
+    width: 20px;
+    display: inline-block;
+    color: #0A84FF;
+}
+
+.createDetail{
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    opacity: 0;
+    visibility: hidden;
+    width: 300px;
+}
+
+.exc__{
+    width: fit-content;
+}
+
+.exc__:hover .createDetail{
+    opacity: 1;
+    visibility: visible;
+}
+
+.company__name{
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.company__container{
+    background-color: #1F0C00;
+    border-radius: 6px;
+    height: 188px;
+    border: 1px solid #0A84FF;
+}
+
+.payinList__container{
+    border: 1px solid #C3C3C3;
+    background: #FFF;
+    border-radius: 4px;
+}
+
+.payinTotal__title{
+    font-size: 16px;
+    color: #0A84FF;
+    font-weight: 600;
+}
+
+.FaSortAmountUp{
+    color: #0A84FF;
+    font-size: 32px;
+}
+
+.payinTotal__amount{
+    font-size: 24px;
+    color: #000;
+    font-weight: 600;
+}
+
+.back__icon{
+    color: #0A84FF;
+    font-size: 28px;
+}
+
+.team__logo{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.create__btn{
+    background-color: #0A84FF;
+    border-radius: 6px;
+}
+
+.MdKeyboardDoubleArrowLeft__contest{
+    width: 32px;
+    height: 32px;
+    border: 1px solid #0A84FF;
+    border-radius: 8px;
+    color: #0A84FF;
+    font-size: 22px;
+    display: grid;
+    place-content: center;
+    cursor: pointer;
+}
+
+.numPage__active{
+    width: 32px;
+    height: 32px;
+    border: 1px solid #0A84FF;
+    background-color: #0A84FF;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 16px;
+    display: grid;
+    place-content: center;
+    cursor: pointer;
+}
+
+.numPage{
+    width: 32px;
+    height: 32px;
+    border: 1px solid #0A84FF;
+    border-radius: 8px;
+    color: #0A84FF;
+    font-size: 16px;
+    display: grid;
+    place-content: center;
+    cursor: pointer;
+}
+
+.pagination__link {
+    cursor: pointer;
+}
+
+.page_link {
+    color: #000;
+    font-weight: 500;
+}

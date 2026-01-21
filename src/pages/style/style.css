@@ -1,0 +1,530 @@
+.noti__header{
+    width: 44px;
+    height: 44px;
+    border: 1px solid #000;
+    border-radius: 4px;
+}
+
+.header__title{
+    font-size: 26px;
+    font-weight: 700;
+    color: #000;
+}
+
+.noti__icon{
+    font-size: 22px;
+    color: #000;
+}
+
+.page__name{
+    font-size: 18px;
+    font-weight: 700;
+    color: #000;
+}
+
+.add__btn{
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: 1px solid #0A84FF;
+    background: #0A84FF;
+    box-shadow: 0px 23px 6px 0px rgba(99, 99, 99, 0.00), 0px 15px 6px 0px rgba(99, 99, 99, 0.01), 0px 8px 5px 0px rgba(99, 99, 99, 0.03), 0px 4px 4px 0px rgba(99, 99, 99, 0.04), 0px 1px 2px 0px rgba(99, 99, 99, 0.05);
+}
+
+
+/* Table style */
+
+.tableList__container{
+    width: 100%;
+    overflow-x: auto;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(70px);
+    margin-top: 20px;
+    border: 1px solid #E1E7EC;
+}
+
+.add_merchant_btn {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 4px;
+    padding: 8px 20px;
+    background-color: #0A84FF;
+}
+
+.tableList__container table{
+    width: 100%;
+    height: fit-content;
+    text-align: center;
+    white-space: nowrap;
+    border-radius: 2px;
+    border: 1px solid #E1E7EC;
+    background: #FFF;
+}
+
+.tableList__container table thead tr{
+    border-bottom: 1px solid #afadad;
+}
+
+.tableList__container table thead tr th{
+    color: #000;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: capitalize;
+    padding: 22px 16px;
+}
+
+/* .tableList__container thead {
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: capitalize;
+    padding: 22px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(40px);
+  border-bottom: 1px solid #000;
+} */
+
+.tableList__container table tbody td{
+    color: #000;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 15px 20px;
+}
+
+.tableList__container table tbody tr{
+    border-bottom: 0.4px solid #BDBDBD;
+}
+
+.tableList__container table tbody tr:last-child{
+    border-bottom: none;
+}
+
+.table__active{
+    color: rgb(80, 218, 80);
+}
+
+.table__pending{
+    color: rgba(171, 87, 10, 1);
+}
+
+.table__reject{
+    color: rgba(191, 0, 0, 1);
+}
+
+.edit__btn{
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    font-size: 18px;
+    background-color: #0A84FF;
+    color: #FFF;
+}
+
+/* Role Style */
+
+.role__listIcon{
+    color: #0A84FF;
+    font-size: 26px;
+}
+
+.role__list{
+    border: 1px solid #C3C3C3;
+    background: #fff;
+    backdrop-filter: blur(70px);
+    border-radius: 4px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+}
+
+.role__listName{
+    color: #000;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+.activeState{
+    background: rgba(57, 227, 131, 0.4);
+    color: #118543;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+.deActiveState{
+    background: rgba(201, 58, 58, 0.40);
+    color: #F44;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+.role__dot{
+    color: #0A84FF;
+    font-size: 22px;
+}
+
+.roleList__count{
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+}
+
+.permission__name{
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+}
+
+.role__moduleName{
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.role__moduleListName{
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.checkList__container{
+    height: 40px;
+}
+
+.check__List{
+    font-size: 14px;
+    color: #fff;
+}
+
+.roleList__btn{
+    width: 100%;
+    height: 48px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+    border-radius: 4px;
+    border: 1px solid #0A84FF;
+    background-color: #0A84FF;
+}
+
+.userList__btn{
+    width: 100%;
+    height: 48px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(70px);
+    background:#0A84FF;
+    border: 1px solid #0A84FF;
+}
+
+.userList__btn:hover{
+    background-color: transparent;
+    border: 1px solid #0A84FF;
+}
+
+.IoSearch__icon{
+    color: #000;
+    font-size: 18px;
+}
+
+.search__inputUser{
+    color: #000;
+    border: none;
+    outline: none;
+    height: 100%;
+}
+
+.search__inputUser::placeholder{
+    color: #000;
+}
+
+.GrUserSettings__role{
+    font-size: 22px;
+    color: #fff;
+}
+
+.css-13cymwt-control{
+    width: 100%;
+    height: 48px;
+    border: 1px solid #C3C3C3;
+    z-index: 100;
+    color: #000;
+    border-radius: 6px;
+    background-color: transparent !important;
+}
+
+/* .css-13cymwt-control:hover{
+    border: 1px solid red !important;
+} */
+
+.css-1jqq78o-placeholder {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.css-t3ipsp-control{
+    width: 100%;
+    height: 48px;
+    background-color: transparent !important;
+    border: 1px solid #0A84FF !important;
+    box-shadow: none !important;
+}
+
+.css-1dimb5e-singleValue{
+    color: #000 !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+.ant-picker-input > input::placeholder {
+      color: #9ca3af;
+}
+
+.css-hlgwow{
+    padding: 2px 16px !important;
+}
+
+.css-t3ipsp-control:hover{
+    border: 1px solid #0A84FF !important;
+}
+
+/* ANTD switch Style */
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-switch{
+    background-color: #F44 !important;
+}  
+
+:where(.css-dev-only-do-not-override-tjsggz).ant-switch.ant-switch-checked{
+    background-color: #00ff2f !important;
+}
+
+/* Checkbox style */
+
+input[type="checkbox"]{
+    appearance: none;
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+    display: flex;
+    place-content: center;
+    border: 1px solid #CFD3D4;
+}
+
+input[type="checkbox"]::after{
+    content: "\2713";
+    font-family: "Font Awesome";
+    font-weight: 300;
+    font-size: 14px;
+    color: #fff;
+}
+
+input[type="checkbox"]:checked{
+    background-color: #0A84FF;
+    outline: 1px solid #0A84FF;
+    font-size: 14px;
+}
+
+.custom-datepicker input {
+    background-color: #1F0C00 !important;
+    color: white; /* selected date text */
+    border-radius: 6px;
+    border: 1px solid #0A84FF;
+  }
+  
+  .custom-datepicker input::placeholder {
+    color: #ffffffa0; 
+  }
+
+
+.tab__name{
+    background-color: #0A84FF;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;   
+}
+
+.tab__nameAct{
+    border: 1px solid #0A84FF;
+    border-radius: 6px;
+    color: #000;
+    font-size: 14px;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(70px);
+}
+
+.custom-datepicker input {
+    background-color: #1F0C00;  /* change background */
+    color: #0A84FF;              /* change text color */
+  }
+  
+  .custom-datepicker .ant-picker-input > input::placeholder {
+    color: #0A84FF;    
+    padding: 4px 30px;             
+  }
+
+  :where(.css-dev-only-do-not-override-1261szd).ant-picker-outlined {
+    background-color: #fff !important;
+    border-color: #1F0C00 !important;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+
+  .scrollbar::-webkit-scrollbar {
+      height: 2px;
+  }
+
+
+  @media only screen and (max-width:768px) {
+    .role__listName{
+        font-size: 14px;
+        font-weight: 600;
+    }
+    .activeState{
+        font-size: 12px;
+    }
+    .deActiveState{
+        font-size: 12px;
+    }
+    .roleList__count{
+        font-size: 14px;
+    }
+    .roleList__btn{
+        height: 38px;
+        font-size: 12px;
+    }
+    .page__name{
+        font-size: 14px;
+    }
+    .add__btn{
+        font-size: 12px;
+    }
+    .tab__name{
+        font-size: 12px;  
+        padding: 6px 16px;
+    }
+    
+    .tab__nameAct{
+        font-size: 12px;
+        padding: 6px 16px;
+    }
+}
+
+.pagination__link {
+      color: #fff;
+}
+
+
+.pagination__container{
+  display: flex;
+  align-items: center;
+  column-gap: 12px;
+}
+
+.pagination__pageNumber{
+  width: 32px;
+  height: 30px;
+  color: #0A84FF;
+  display: grid;
+  place-content: center;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.pagination__pre{
+  color: #0A84FF;
+  border-bottom: 1px solid #0A84FF;
+}
+
+.pagination__pageNumber:hover{
+  background-color: #0A84FF;
+  color: #fff;
+}
+
+.pagination__pageActive{
+  width: 32px;
+  height: 30px;
+  background-color: #0A84FF;
+  color: #fff;
+  display: grid;
+  place-content: center;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.view_btn {
+     /* width: 60px; */
+  padding: 4px 14px;
+  /* height: 30px; */
+  background-color: #0A84FF;
+  color: #fff;
+  display: grid;
+  place-content: center;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+.custom-datee .ant-picker {
+  height: 48px;         /* Your height */
+  border-color: #d1d5db; /* Tailwind's gray-300 */
+  width: 100%;
+}
+
+
+.custom-datee .ant-picker-input > input {
+  height: 48px;
+}
+
+
+.addBene__container {
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    display: flex;
+    justify-content: end;
+    transition: opacity 0.5s ease, visibility 0.5s ease, pointer-events 0.5s ease;
+}
+
+.addBene__open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.addBene__form {
+    width: 427px;
+    height: 100%;
+    background-color: #fff;
+    transform: translateX(100%);
+    transition: transform 0.5s ease;
+}
+
+.addBene__open .addBene__form {
+    transform: translateX(0);
+}

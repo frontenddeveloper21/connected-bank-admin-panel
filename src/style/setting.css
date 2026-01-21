@@ -1,0 +1,19 @@
+/* .setting__viewContent{
+    width: calc(100% - 240px);
+    margin-left: 246px;
+} */
+
+.setting__viewContent {
+    transition: all 0.3s ease;
+    padding: 0px;
+  }
+  
+  .setting__viewContent.expanded {
+    margin-left: 226px;
+    width: calc(100% - 226px);
+  }
+  
+  .setting__viewContent.collapsed {
+    margin-left: 40px;
+    width: calc(100% - 40px);
+  }
