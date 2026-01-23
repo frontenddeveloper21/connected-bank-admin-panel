@@ -9,7 +9,7 @@ import { fetchUTIupdate } from '../../utilities/axios';
 import { useNavigate } from 'react-router-dom';
 import { useSelector } from 'react-redux';
 import ReactPaginate from 'react-paginate';
-import { MdCancel, MdKeyboardDoubleArrowLeft, MdKeyboardDoubleArrowRight } from 'react-icons/md';
+import { MdCancel, MdCancelPresentation, MdKeyboardDoubleArrowLeft, MdKeyboardDoubleArrowRight } from 'react-icons/md';
 import { FiSearch } from 'react-icons/fi';
 import { AiOutlineClose } from 'react-icons/ai';
 import LoaderWrapper from '../../component/loader/LoaderWrapper';
@@ -23,6 +23,7 @@ import autoTable from "jspdf-autotable";
 import { AiOutlineFilePdf } from "react-icons/ai";
 import "../style/account.css"
 import DatePicker from "react-datepicker";
+import { RxCross2 } from "react-icons/rx";
 const LectureLog = () => {
     const [popup, setPopup] = useState(false)
     const [selectedFields, setSelectedFields] = useState([]);
@@ -334,13 +335,11 @@ const LectureLog = () => {
             count: item.Count || 0,
             amount: item.Amount || 0,
             haoda_fee: item.Haoda_Fee || 0,
-            bank_fee: item.Bank_fees_Gst || 0,
+            axis_fee: item.axisfees || 0,
             gst: item.Haoda_Gst || 0,
-            bank_gst: item.Bank_Gst || 0,
             gst_status: item.gst_status || "-"
         }));
     };
-
 
     const exportToPDF = () => {
         const exportData = formatExportData();
@@ -493,7 +492,7 @@ const LectureLog = () => {
                                     className="flex items-center justify-end gap-1 py-2.5 px-1 absolute right-1"
                                     title="Clear filters"
                                 >
-                                    <span className='text-blue-600 hover:text-blue-700'> <MdCancel /></span>
+                                    <span className='text-gray-600 cursor-pointer'> <RxCross2 /></span>
                                 </button>
                             )}
                             <DatePicker
@@ -533,7 +532,7 @@ const LectureLog = () => {
                                     className="flex items-center justify-end gap-1 py-2.5 px-1 absolute right-1"
                                     title="Clear filters"
                                 >
-                                    <span className='text-blue-600 hover:text-blue-700'> <MdCancel /></span>
+                                    <span className='text-gray-600 cursor-pointer'> <RxCross2 /></span>
                                 </button>
                             )}
                             <DatePicker
@@ -671,7 +670,7 @@ const LectureLog = () => {
                                     <td className='text-left'>₹ {item?.axisfees || "0"}</td>
 
                                     {/* GST Status with colors */}
-                                    <td className='text-left'>₹ {item?.gst || "0"}</td>
+                                    <td className='text-left'>{item?.gst || "-"}</td>
                                     <td>
                                         <span className={
                                             item?.gst_status === "Active"
@@ -714,7 +713,7 @@ const LectureLog = () => {
                         ) : (
                             <tr>
                                 <td colSpan="15" className="text-center py-4">
-                                    No Data Found
+                                   No ledger records available
                                 </td>
                             </tr>
                         )}

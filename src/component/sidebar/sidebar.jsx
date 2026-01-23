@@ -258,7 +258,7 @@ const Sidebar = ({ sidebarToggle }) => {
 
                {permissionId?.some((mod) => mod.module_id === 12) && (
                  <div>
-                  {permissionId?.some((mod) => mod.module_id === 12) && (
+                  {/* {permissionId?.some((mod) => mod.module_id === 12) && (
                     <button
                       onMouseEnter={() => setHoveredItem("complaince")}
                       onMouseLeave={() => setHoveredItem("")}
@@ -278,7 +278,7 @@ const Sidebar = ({ sidebarToggle }) => {
                         <ChevronRight size={18} />
                       )}
                     </button>
-                   )} 
+                   )}  */}
 
                   <div
                     className={`transition-all duration-300 ease-in-out overflow-hidden ${openMenu === "complaince"
@@ -325,7 +325,7 @@ const Sidebar = ({ sidebarToggle }) => {
 
                {permissionId?.some((mod) => mod.module_id === 21) && (
                  <div>
-                  {permissionId?.some((mod) => mod.module_id === 21) && (
+                  {/* {permissionId?.some((mod) => mod.module_id === 21) && (
                     <button
                       onMouseEnter={() => setHoveredItem("support")}
                       onMouseLeave={() => setHoveredItem("")}
@@ -345,7 +345,7 @@ const Sidebar = ({ sidebarToggle }) => {
                         <ChevronRight size={18} />
                       )}
                     </button>
-                   )} 
+                   )}  */}
 
                   <div
                     className={`transition-all duration-300 ease-in-out overflow-hidden ${openMenu === "support"

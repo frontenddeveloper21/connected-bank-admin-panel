@@ -29,7 +29,7 @@ import Merchant from "./pages/Merchant/Merchant"
 import IndexUser from "./pages/usermanagement/indexUser"
 import View from "./pages/Merchant/merchant/View"
 import Action from "./pages/Merchant/merchant/Action"
-import IpSecurity from "./pages/IpSecurity/IpSecurity"
+// import IpSecurity from "./pages/IpSecurity/IPSecurity.jsx"
 import Assigned from "./pages/Merchant/Assigned"
 import UnAssigned from "./pages/Merchant/Unassigned"
 import Pending from "./pages/Merchant/Pending"
@@ -109,7 +109,7 @@ function App() {
               <Route path="/" element={<Dashboard />} />
               <Route path="/merchant" element={<Merchant />} />
               <Route path="/sbi-merchant" element={<IndexSbi />} />
-              <Route path="/ip-security" element={<IpSecurity />} />
+              {/* <Route path="/ip-security" element={<IpSecurity />} /> */}
               <Route path="/user/role" element={<Role />} />
               <Route path="/user/department" element={<Department />} />
               <Route path="/user/user-list" element={<UserList />} />

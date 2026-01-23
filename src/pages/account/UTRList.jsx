@@ -793,8 +793,6 @@ const UTRList = () => {
     }, [addForm.open_balance, addForm.amount]);
 
 
-
-
     const handleClear = () => {
         setSearchQuery("");
         fetchUtrApproced();

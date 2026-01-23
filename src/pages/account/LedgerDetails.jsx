@@ -209,7 +209,7 @@ const LedgerDetails = () => {
                             </tr>
                         ) : data?.length > 0 ? (
                             data.slice(1).map((item, index) => (
-
+                                
                                 <tr key={index}>
 
                                     <td>{currentPage * itemsPerPage + index + 1}</td>

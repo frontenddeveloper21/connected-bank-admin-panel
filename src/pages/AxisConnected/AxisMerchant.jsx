@@ -508,8 +508,8 @@ const MerchantList = () => {
                   <td className='grid place-content-center'>
                     {item?.api_key_status === 0 ? <button className='text-xs bg-[#0A84FF] cursor-pointer grid place-content-center w-[100px] h-8 rounded-lg text-white font-medium tracking-[1px] border-none outline-none' onClick={() => clickGenerateKey(item?.mid)}> {keyLoader === item?.mid ?
                       <ButtonLoader />
-                      : <span className='text-white text-xs'>Generate</span>} </button> : <button className='text-xs bg-[rgba(245,126,119,0.16)] cursor-pointer grid place-content-center w-[100px] h-8 rounded-lg text-[#CC5F5F] font-medium tracking-[1px] border-none outline-none' onClick={() => updateDeveloper(item)}> {updateDevLoader === item?.mid ?
-                        <ButtonLoader /> : <span className='text-[#CC5F5F] text-xs'>Degenerate</span>} </button>}
+                      : <span className='text-white text-xs'>Generate</span>} </button> : <button className='text-xs bg-[rgba(245,126,119,0.16)] cursor-no-drop grid place-content-center w-[100px] h-8 rounded-lg text-[#CC5F5F] font-medium tracking-[1px] border-none outline-none' onClick={() => updateDeveloper(item)}> {updateDevLoader === item?.mid ?
+                        <ButtonLoader /> : <span className='text-[#CC5F5F] text-xs '>Degenerate</span>} </button>}
                   </td>
                   
                 </tr>
